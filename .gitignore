@@ -1,1 +1,12 @@
 __pycache__/
+*.pyc
+*.pyo
+*.log
+venv/
+.venv/
+*.png
+*.txt
+logs/
+sandbox_root/
+git_key_project
+git_key_project.pub
