@@ -10,8 +10,8 @@ echo "🔹 Installing Python + pip + venv..."
 sudo apt install -y python3 python3-pip python3-venv
 
 # ==== GitHub Config ====
-GITHUB_USER="Divyansh-9"
-GITHUB_EMAIL="divyanshuniyal185@gmail.com"
+GITHUB_USER="Enter user name"
+GITHUB_EMAIL="Enter User id"
 GITHUB_REPO="https://github.com/$GITHUB_USER/sandbox-project.git"
 PROJECT_NAME="sandbox_project"
 
