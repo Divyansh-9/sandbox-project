@@ -59,7 +59,7 @@ if [ -z "$(git log --oneline 2>/dev/null)" ]; then
     git remote add origin $GITHUB_REPO 2>/dev/null || true
 fi
 
-echo "✅ Setup complete!"
-echo "👉 To start working each time, run:"
+echo "Setup complete!"
+echo "To start working each time, run:"
 echo "   cd ~/$PROJECT_NAME"
 echo "   source venv/bin/activate"
