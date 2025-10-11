@@ -5,8 +5,11 @@ __pycache__/
 venv/
 .venv/
 *.png
-*.txt
 logs/
 sandbox_root/
 git_key_project
 git_key_project.pub
+
+# Allow specific txt files
+!requirements.txt
+!README.md
