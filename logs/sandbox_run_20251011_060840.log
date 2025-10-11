@@ -1,0 +1,12 @@
+[Sandbox] Launching: python3 test_script.py
+[Sandbox] Running in non-chroot mode (testing)
+[Parent] Monitoring PID 10469
+[Monitor] CPU: 96.90% | Memory: 8.95 MB
+[Monitor] CPU: 98.90% | Memory: 8.95 MB
+[Monitor] CPU: 99.70% | Memory: 8.95 MB
+[Monitor] CPU: 100.10% | Memory: 8.95 MB
+[Monitor] CPU: 100.30% | Memory: 8.95 MB
+[Monitor] CPU: 98.90% | Memory: 8.95 MB
+[Monitor] CPU: 89.00% | Memory: 0.00 MB
+[Sandbox] Process 10469 killed after timeout.
+[Sandbox] Log saved to /home/Idred/sandbox_project/logs/sandbox_run_20251011_060840.log

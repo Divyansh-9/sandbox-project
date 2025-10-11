@@ -1,0 +1,16 @@
+[Sandbox] Starting process: python3 test_script.py
+[Monitor] CPU: 91.90% | Memory: 9.03 MB
+[Monitor] CPU: 99.90% | Memory: 9.03 MB
+[Monitor] CPU: 97.90% | Memory: 9.03 MB
+[Monitor] CPU: 99.80% | Memory: 9.03 MB
+[Monitor] CPU: 101.20% | Memory: 9.03 MB
+[Monitor] CPU: 97.90% | Memory: 9.03 MB
+[Monitor] CPU: 101.80% | Memory: 9.03 MB
+[Monitor] CPU: 97.80% | Memory: 9.03 MB
+[Monitor] CPU: 97.70% | Memory: 9.03 MB
+[Monitor] CPU: 101.70% | Memory: 9.03 MB
+[Monitor] CPU: 100.40% | Memory: 9.03 MB
+[Monitor] CPU: 99.00% | Memory: 9.03 MB
+[Monitor] CPU: 99.40% | Memory: 9.03 MB
+[Monitor] CPU: 100.00% | Memory: 9.03 MB
+[Sandbox] Process killed due to timeout.
